@@ -36,9 +36,6 @@ been going deeper into infrastructure, automation, and cloud ever since.
 - ☁️ [cloud-engineering-portfolio](https://github.com/Woyengidinipre/cloud-engineering-portfolio) — AWS projects and DevOps practices
 - 🖥️ [devops-deployment-script](https://github.com/Woyengidinipre/devops-deployment-script) — Shell automation scripts
 
-## GitHub Stats
-
-![Dinipre's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Woyengidinipre&show_icons=true&theme=dark&hide_border=true)
 
 ## Connect
 
