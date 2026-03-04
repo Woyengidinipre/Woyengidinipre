@@ -38,10 +38,10 @@ been going deeper into infrastructure, automation, and cloud ever since.
 
 ## GitHub Stats
 
-![Dinipre's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Woyengidinipre&show_icons=true&theme=dark)
+![Dinipre's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Woyengidinipre&show_icons=true&theme=dark&hide_border=true)
 
 ## Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dinipre%20Ikpaikpai-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/dinipreikpaikpai)
-[![Medium](https://img.shields.io/badge/Medium-@woyengidiniprefavourodonkumo-black?style=flat&logo=medium)](https://medium.com/@woyengidiniprefavourodonkumo)
-[![X](https://img.shields.io/badge/X-@adoseofdini-black?style=flat&logo=x)](http://x.com/adoseofdini)
+- 🔗 [LinkedIn](https://www.linkedin.com/in/dinipreikpaikpai)
+- ✍️ [Medium](https://medium.com/@woyengidiniprefavourodonkumo)
+- 🐦 [X / Twitter](http://x.com/adoseofdini)
