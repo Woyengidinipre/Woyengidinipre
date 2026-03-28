@@ -1,7 +1,7 @@
 # Hi, I'm Woyengidinipre Favour-Odonkumo Ikpaikpai👋
 # You can call me Dini (Dee-nee) 👋
 
-Biochemistry student at Niger Delta University making a deliberate pivot into 
+Biochemist making a deliberate pivot into 
 Cloud and DevOps Engineering. I got into tech through web development and have 
 been going deeper into infrastructure, automation, and cloud ever since.
 
